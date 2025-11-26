@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="ChatGPT">
+
+  <!-- CANAL 1 -->
+  <channel id="ligamx1">
+    <display-name>Liga MX 1</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/MX_logo.png/330px-MX_logo.png" />
+  </channel>
+
+  <programme start="20251126T000000 -0600" stop="20251126T235900 -0600" channel="ligamx1">
+    <title>FC Juárez vs Toluca - Cuartos de final (Ida CL25)</title>
+    <desc>Transmisión completa del partido FC Juárez vs Toluca correspondiente a los Cuartos de Final (Ida) del Clausura 2025.</desc>
+    <category>Deportes</category>
+    <category>Fútbol</category>
+  </programme>
+
+
+  <!-- CANAL 2 -->
+  <channel id="ligamx2">
+    <display-name>Liga MX 2</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/MX_logo.png/330px-MX_logo.png" />
+  </channel>
+
+  <programme start="20251126T000000 -0600" stop="20251126T235900 -0600" channel="ligamx2">
+    <title>Monterrey vs América</title>
+    <desc>Monterrey se enfrenta a América el 26 de noviembre de 2025 a las 9:00 p. m. EST. Partido correspondiente a la Liga MX (Apertura).</desc>
+    <category>Deportes</category>
+    <category>Fútbol</category>
+  </programme>
+
+
+  <!-- CANAL 3 -->
+  <channel id="ligamx3">
+    <display-name>Liga MX 3</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/MX_logo.png/330px-MX_logo.png" />
+  </channel>
+
+  <programme start="20251126T000000 -0600" stop="20251126T235900 -0600" channel="ligamx3">
+    <title>Tijuana vs Tigres - Cuartos de final (Ida CL25)</title>
+    <desc>Transmisión completa del partido Tijuana vs Tigres correspondiente a los Cuartos de Final (Ida) del Clausura 2025.</desc>
+    <category>Deportes</category>
+    <category>Fútbol</category>
+  </programme>
+
+
+  <!-- CANAL 4 -->
+  <channel id="ligamx4">
+    <display-name>Liga MX 4</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/MX_logo.png/330px-MX_logo.png" />
+  </channel>
+
+  <programme start="20251126T000000 -0600" stop="20251126T235900 -0600" channel="ligamx4">
+    <title>Liga MX 4</title>
+    <desc>Programación general Liga MX.</desc>
+    <category>Deportes</category>
+    <category>Fútbol</category>
+  </programme>
+
+</tv>
